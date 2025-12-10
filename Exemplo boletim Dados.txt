@@ -1,0 +1,28 @@
+
+
+{'aluno:': 'Bruno', 'nota:': {'1 bimestre': 5.0, '2 bimestre': 6.0, '3 bimestre': 8.0, '4 bimestre': 6.0, 'media': '6.25', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'Walter', 'nota:': {'1 bimestre': 5.0, '2 bimestre': 6.0, '3 bimestre': 8.0, '4 bimestre': 7.0, 'media': '6.50', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'wanderson', 'nota:': {'1 bimestre': 6.0, '2 bimestre': 8.0, '3 bimestre': 7.0, '4 bimestre': 6.0, 'media': '6.75', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'Cleide', 'nota:': {'1 bimestre': 6.0, '2 bimestre': 6.0, '3 bimestre': 6.0, '4 bimestre': 6.0, 'media': '6.00', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'Cecilia', 'nota:': {'1 bimestre': 6.0, '2 bimestre': 9.0, '3 bimestre': 4.0, '4 bimestre': 5.0, 'media': '6.00', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'Leticia', 'nota:': {'1 bimestre': 6.0, '2 bimestre': 7.0, '3 bimestre': 6.0, '4 bimestre': 8.0, 'media': '6.75', 'resultado': 'aluno aprovado'}}
+
+
+
+{'aluno:': 'Junior', 'nota:': {'1 bimestre': 5.0, '2 bimestre': 4.0, '3 bimestre': 2.0, '4 bimestre': 3.0, 'media': '3.50', 'resultado': 'aluno reprovado'}}
+

@@ -1,0 +1,95 @@
+
+
+
+=========================================
+            BOLETIM DO ALUNO
+=========================================
+Nome do aluno: Caio
+
+Notas:
+ - 1º Bimestre: 4.0
+ - 2º Bimestre: 9.0
+ - 3º Bimestre: 5.0
+ - 4º Bimestre: 8.0
+
+Média Final: 6.50
+Resultado: aluno aprovado
+=========================================
+
+
+
+
+
+=========================================
+            BOLETIM DO ALUNO
+=========================================
+Nome do aluno: ana
+
+Notas:
+ - 1º Bimestre: 8.0
+ - 2º Bimestre: 6.0
+ - 3º Bimestre: 9.0
+ - 4º Bimestre: 6.0
+
+Média Final: 7.25
+Resultado: aluno aprovado
+=========================================
+
+
+
+
+
+=========================================
+            BOLETIM DO ALUNO
+=========================================
+Nome do aluno: Maria
+
+Notas:
+ - 1º Bimestre: 9.0
+ - 2º Bimestre: 8.0
+ - 3º Bimestre: 5.0
+ - 4º Bimestre: 6.0
+
+Média Final: 7.00
+Resultado: aluno aprovado
+=========================================
+
+
+
+
+
+=========================================
+            BOLETIM DO ALUNO
+=========================================
+Nome do aluno: Joao
+
+Notas:
+ - 1º Bimestre: 5.0
+ - 2º Bimestre: 5.0
+ - 3º Bimestre: 6.0
+ - 4º Bimestre: 7.0
+
+Média Final: 5.75
+Resultado: aluno aprovado
+=========================================
+
+
+
+
+
+=========================================
+            BOLETIM DO ALUNO
+=========================================
+Nome do aluno: Pedro
+
+Notas:
+ - 1º Bimestre: 4.0
+ - 2º Bimestre: 5.0
+ - 3º Bimestre: 4.0
+ - 4º Bimestre: 3.0
+
+Média Final: 4.00
+Resultado: aluno reprovado
+=========================================
+
+
